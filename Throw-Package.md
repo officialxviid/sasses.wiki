@@ -1,21 +1,40 @@
-<h1 align="center" style="color: magenta">
-    Sasses Throw Module 
-</h1>
+<h1>Getting Started</h1>
 
-<p align="center">
-    <strong>Provides Sass functions to standardize exception messages</strong>
-</p>
+<h2>Installation</h2>
 
-<p align="center">
-    <img src="https://img.shields.io/badge/@sasses/throw-c69"/>
-    <a href="https://www.npmjs.com/package/@sasses/throw"><img alt="NPM" src="https://img.shields.io/npm/v/%40sasses%2Fthrow"/></a>
-    <a href="https://packagist.org/packages/officialxviid/sasses"><img alt="Composer" src="https://img.shields.io/packagist/v/officialxviid/sasses"/></a>
-    <a href="https://github.com/officialxviid/sasses/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/officialxviid/sasses"/></a>
-</p>
+<h3>Node Package Manager (NPM)</h3>
 
-<h2>Mixins</h2>
+```bash
+npm i @sasses/throw
+```
 
-<h3>Exception Mixin</h3>
+<h2>How to Use</h2>
+<p>Use the package like any other Sass module:</p>
+
+```scss
+@use "@sasses/throw";
+```
+
+<p>If you are not using the Sass <a href="https://sass-lang.com/documentation/js-api/classes/nodepackageimporter/">Node.js package importer</a>, you may need to include the full path name:</p>
+
+```scss
+// This is only an example, your path may be different
+@use "../node_modules/sasses/throw";
+```
+
+<p>Depending on your setup, you may need to configure <code>node_modules</code> as include path:</p>
+
+```js
+const sass = require('sass');
+
+sass.compile(filePath, {
+  loadPaths: ['node_modules']
+});
+```
+
+<h1>Mixins</h1>
+
+<h2>Exception Mixin</h2>
 
 ```scss
 throw.exception($message, $source: null, $catch: false);
@@ -26,7 +45,7 @@ throw-exception($message, $source: null, $catch: false);
 <p>Use in place of <code>@error</code> statements inside mixins or other control structures with CSS output (not functions).</p>
 <p>When the <code>$catch</code> parameter is set, the function will output errors as comments without stopping compilation.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$message</code>
@@ -63,10 +82,10 @@ throw-exception($message, $source: null, $catch: false);
     </dd>
 </dl>
 
-<h4>Output</h4>
+<h3>Output</h3>
 <p>A message detailing the source and error, when <code>$catch</code> is <code>true</code>.</p>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
     
@@ -87,7 +106,7 @@ $total: 6;
 
 </details>
 
-<h3>Variable Mixin</h3>
+<h2>Variable Mixin</h2>
 
 ```scss
 throw.variable($message, $catch: false, $names...);
@@ -98,7 +117,7 @@ variable-exception($message, $catch: false, $names...);
 <p>Use in place of variable <code>@error</code> statements inside mixins or other control structures with CSS output (not functions).</p>
 <p>When the <code>$catch</code> parameter is set, the function will output errors as comments without stopping compilation.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$message</code>
@@ -132,7 +151,7 @@ variable-exception($message, $catch: false, $names...);
     </dd>
 </dl>
 
-<h4>Output</h4>
+<h3>Output</h3>
 <p>A message detailing the variable source and error, when <code>$catch</code> is <code>true</code>.</p>
 
 <h4>Example</h4>
@@ -156,7 +175,7 @@ $height: 20rem !default;
 
 </details>
 
-<h3>Variable Type Mixin</h3>
+<h2>Variable Type Mixin</h2>
 
 ```scss
 throw.variable-type($name, $value, $catch: false, $types...);
@@ -167,7 +186,7 @@ variable-type-exception($name, $value, $catch: false, $types...);
 <p>Use in place of variable type <code>@error</code> statements inside mixins or other control structures with CSS output (not functions).</p>
 <p>When the <code>$catch</code> parameter is set, the function will output errors as comments without stopping compilation.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$name</code>
@@ -210,10 +229,10 @@ variable-type-exception($name, $value, $catch: false, $types...);
     </dd>
 </dl>
 
-<h4>Output</h4>
+<h3>Output</h3>
 <p>A message detailing the variable type source and error, when <code>$catch</code> is <code>true</code>.</p>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
     
@@ -235,7 +254,7 @@ $height: 20rem !default;
 
 </details>
 
-<h3>Parameter Mixin</h3>
+<h2>Parameter Mixin</h2>
 
 ```scss
 throw.parameter($message, $context, $catch: false, $names...);
@@ -246,7 +265,7 @@ parameter-exception($message, $context, $catch: false, $names...);
 <p>Use in place of parameter <code>@error</code> statements inside mixins or other control structures with CSS output (not functions).</p>
 <p>When the <code>$catch</code> parameter is set, the function will output errors as comments without stopping compilation.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$message</code>
@@ -289,10 +308,10 @@ parameter-exception($message, $context, $catch: false, $names...);
     </dd>
 </dl>
 
-<h4>Output</h4>
+<h3>Output</h3>
 <p>A message detailing the parameter source and error, when <code>$catch</code> is <code>true</code>.</p>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
     
@@ -332,7 +351,7 @@ parameter-exception($message, $context, $catch: false, $names...);
 
 </details>
 
-<h3>Parameter Type Mixin</h3>
+<h2>Parameter Type Mixin</h2>
 
 ```scss
 throw.parameter-type($context, $name, $value, $catch: false, $types...);
@@ -343,7 +362,7 @@ parameter-type-exception($context, $name, $value, $catch: false, $types...);
 <p>Use in place of parameter <code>@error</code> statements inside mixins or other control structures with CSS output (not functions).</p>
 <p>When the <code>$catch</code> parameter is set, the function will output errors as comments without stopping compilation.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$context</code>
@@ -395,10 +414,10 @@ parameter-type-exception($context, $name, $value, $catch: false, $types...);
     </dd>
 </dl>
 
-<h4>Output</h4>
+<h3>Output</h3>
 <p>A message detailing the parameter type source and error, when <code>$catch</code> is <code>true</code>.</p>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
     
@@ -438,9 +457,9 @@ parameter-type-exception($context, $name, $value, $catch: false, $types...);
 
 </details>
 
-<h2>Functions</h2>
+<h1>Functions</h1>
 
-<h3>Exception Function</h3>
+<h2>Exception Function</h2>
 
 ```scss
 throw.exception($message, $source: null, $catch: false);
@@ -451,7 +470,7 @@ throw-exception($message, $source: null, $catch: false);
 <p>Use in place of <code>@error</code> statements inside functions.</p>
 <p>When the <code>$catch</code> parameter is set, the function will return errors without stopping compilation. </p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$message</code>
@@ -488,7 +507,7 @@ throw-exception($message, $source: null, $catch: false);
     </dd>
 </dl>
 
-<h4>Return Value</h4>
+<h3>Return Value</h3>
 <dl>
     <dt>
         <a target="_blank" href="https://sass-lang.com/documentation/values/strings/">String</a>
@@ -498,7 +517,7 @@ throw-exception($message, $source: null, $catch: false);
     </dd>
 </dl>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
     
@@ -520,7 +539,7 @@ throw-exception($message, $source: null, $catch: false);
 
 </details>
 
-<h3>Variable Function</h3>
+<h2>Variable Function</h2>
 
 ```scss
 throw.variable($message, $catch: false, $names...);
@@ -530,7 +549,7 @@ variable-exception($message, $catch: false, $names...);
 
 <p>Returns an error message stating an issue with one or more variables.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$message</code>
@@ -564,7 +583,7 @@ variable-exception($message, $catch: false, $names...);
     </dd>
 </dl>
 
-<h4>Return Value</h4>
+<h3>Return Value</h3>
 <dl>
     <dt>
         <a target="_blank" href="https://sass-lang.com/documentation/values/strings/">String</a>
@@ -574,7 +593,7 @@ variable-exception($message, $catch: false, $names...);
     </dd>
 </dl>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
 
@@ -595,7 +614,7 @@ $height: 20rem !default;
 
 </details>
 
-<h3>Variable Type Function</h3>
+<h2>Variable Type Function</h2>
 
 ```scss
 throw.variable-type($name, $value, $catch: false, $types...);
@@ -605,7 +624,7 @@ variable-type-exception($name, $value, $catch: false, $types...);
 
 <p>Returns an error message stating a variable received the wrong type.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$name</code>
@@ -648,7 +667,7 @@ variable-type-exception($name, $value, $catch: false, $types...);
     </dd>
 </dl>
 
-<h4>Return Value</h4>
+<h3>Return Value</h3>
 <dl>
     <dt>
         <a target="_blank" href="https://sass-lang.com/documentation/values/strings/">String</a>
@@ -658,7 +677,7 @@ variable-type-exception($name, $value, $catch: false, $types...);
     </dd>
 </dl>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
 
@@ -680,7 +699,7 @@ $height: 20rem !default;
 
 </details>
 
-<h3>Parameter Function</h3>
+<h2>Parameter Function</h2>
 
 ```scss
 throw.parameter($message, $context, $catch: false, $names...);
@@ -690,7 +709,7 @@ parameter-exception($message, $context, $catch: false, $names...);
 
 <p>Returns an error message stating an issue with one or more parameters.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$message</code>
@@ -733,10 +752,10 @@ parameter-exception($message, $context, $catch: false, $names...);
     </dd>
 </dl>
 
-<h4>Return Value</h4>
+<h3>Return Value</h3>
 <p>A message detailing the parameter source and error, when <code>$catch</code> is <code>true</code>.</p>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
     
@@ -759,7 +778,7 @@ parameter-exception($message, $context, $catch: false, $names...);
 
 </details>
 
-<h3>Parameter Type Function</h3>
+<h2>Parameter Type Function</h2>
 
 ```scss
 throw.parameter-type($context, $name, $value, $catch: false, $types...);
@@ -769,7 +788,7 @@ parameter-type-exception($context, $name, $value, $catch: false, $types...);
 
 <p>Returns an error message stating a parameter received the wrong type.</p>
 
-<h4>Parameters</h4>
+<h3>Parameters</h3>
 <dl>
     <dt>
         <code>$context</code>
@@ -821,10 +840,10 @@ parameter-type-exception($context, $name, $value, $catch: false, $types...);
     </dd>
 </dl>
 
-<h4>Return Value</h4>
+<h3>Return Value</h3>
 <p>A message detailing the parameter type source and error, when <code>$catch</code> is <code>true</code>.</p>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
     
