@@ -26,7 +26,7 @@ npm i @sasses/throw
 
 ```scss
 // This is only an example, your path may be different
-@use "../node_modules/sasses/throw";
+@use "../node_modules/@sasses/throw";
 ```
 
 <p>Depending on your setup, you may need to configure <code>node_modules</code> as include path:</p>
