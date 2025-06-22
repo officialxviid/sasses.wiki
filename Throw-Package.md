@@ -1,9 +1,9 @@
-<a href="https://www.npmjs.com/package/@sasses/throw"><img align="right" alt="Version" src="https://img.shields.io/npm/v/%40sasses%2Fthrow"/></a>
-<a href="https://www.npmjs.com/package/@sasses/throw"><img align="right" alt="License" src="https://img.shields.io/github/license/officialxviid/sasses"/></a>
-
 <blockquote>
     ✨ <strong>Provides Sass mixins and functions to standardize exception messages.</strong>
 </blockquote>
+
+<a href="https://www.npmjs.com/package/@sasses/throw"><img alt="Version" src="https://img.shields.io/npm/v/%40sasses%2Fthrow"/></a>
+<a href="https://www.npmjs.com/package/@sasses/throw"><img alt="License" src="https://img.shields.io/github/license/officialxviid/sasses"/></a>
 
 <h1>Getting Started</h1>
 
