@@ -161,7 +161,7 @@ variable-exception($message, $catch: false, $names...);
 <h3>Output</h3>
 <p>A message detailing the variable source and error, when <code>$catch</code> is <code>true</code>.</p>
 
-<h4>Example</h4>
+<h3>Example</h3>
 <details>
     <summary>View SCSS Code</summary>
     
