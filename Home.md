@@ -37,7 +37,7 @@ composer require officialxviid/sasses
 
 <h2>How to Use</h2>
 
-<p>For example, we use the <code>parameter-type()</code> function in the <strong>throw package</strong>.</p>
+<p>For example, we use the <code><a href="https://github.com/officialxviid/sasses/wiki/Throw-Package#parameter-type-function">parameter-type()</a></code> function in the <strong><a href="https://github.com/officialxviid/sasses/wiki/Throw-Package">throw package</a></strong>.</p>
 
 ```scss
 throw.parameter-type($context, $name, $value, $catch: false, $types...);
