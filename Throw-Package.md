@@ -760,7 +760,14 @@ parameter-exception($message, $context, $catch: false, $names...);
 </dl>
 
 <h3>Return Value</h3>
-<p>A message detailing the parameter source and error, when <code>$catch</code> is <code>true</code>.</p>
+<dl>
+    <dt>
+        <a target="_blank" href="https://sass-lang.com/documentation/values/strings/">String</a>
+    </dt>
+    <dd>
+        A message detailing the parameter source and error, when <code>$catch</code> is <code>true</code>.
+    </dd>
+</dl>
 
 <h3>Example</h3>
 <details>
@@ -848,7 +855,14 @@ parameter-type-exception($context, $name, $value, $catch: false, $types...);
 </dl>
 
 <h3>Return Value</h3>
-<p>A message detailing the parameter type source and error, when <code>$catch</code> is <code>true</code>.</p>
+<dl>
+    <dt>
+        <a target="_blank" href="https://sass-lang.com/documentation/values/strings/">String</a>
+    </dt>
+    <dd>
+        A message detailing the parameter type source and error, when <code>$catch</code> is <code>true</code>.
+    </dd>
+</dl>
 
 <h3>Example</h3>
 <details>
